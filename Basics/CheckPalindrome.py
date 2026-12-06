@@ -1,13 +1,16 @@
-n = 14341
-num = n
-result = 0
-while num > 0:
-    lastdigit = num % 10
-    result = result * 10 + lastdigit
-    num = num // 10
+def isPalindrome(n):
+    num = n
+    revNum = 0
 
-if n == result:
-    print("Palindrome")
+    while num > 0:
+        lastdigit = num % 10
+        revNum = (revNum * 10) + lastdigit
+        num = num // 10
+        
+    if revNum == n:
+        return True
+    else:
+        return False
 
-else:
-    print("Not Palindrome")
+n = 121
+print(isPalindrome(n))
